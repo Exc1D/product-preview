@@ -29,14 +29,19 @@ body {
 
 main,
 .catalog,
-img,
-#title {
+.title {
   width: 100%;
   height: auto;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
+}
+.product-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
 }
 
 .catalog {
@@ -45,7 +50,7 @@ img,
 }
 
 .catalog,
-#title {
+.title {
   gap: var(--spacing-400);
 
   color: var(--grey);
@@ -61,12 +66,16 @@ img,
   letter-spacing: 5px;
 }
 
-#title h1 {
+.title h1 {
   color: var(--black);
   font-family: "Fraunces", serif;
   font-size: 2rem;
   font-weight: 700;
   line-height: 100%;
+}
+
+.title p {
+  font-size: 14px;
 }
 .price {
   display: flex;
@@ -84,8 +93,8 @@ img,
 }
 
 .add-to-cart {
-  width: 286px;
-  height: 50px;
+  width: 100%;
+  height: 3.125rem;
 
   display: flex;
   flex-direction: row;
@@ -103,6 +112,10 @@ img,
   font-weight: 700;
   line-height: 110%;
 }
+.add-to-cart:hover {
+  background-color: rgba(26, 64, 50, 1);
+  cursor: pointer;
+}
 
 .add-to-cart img {
   width: 1rem;
@@ -110,9 +123,47 @@ img,
 }
 
 .attribution {
+  margin-top: 1rem;
   font-size: 11px;
   text-align: center;
 }
 .attribution a {
   color: hsl(228, 45%, 44%);
+}
+
+@media (min-width: 768px) {
+  body {
+    padding: 17.875rem 5.25rem;
+  }
+
+  main {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: stretch;
+  }
+
+  main .product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .catalog {
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    padding: 17.875rem 26.25rem;
+  }
 }

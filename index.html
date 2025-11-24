@@ -29,12 +29,19 @@
   </head>
   <body>
     <main>
-      <img
-        src="images/image-product-mobile.jpg"
-        alt="an elegant bottle of Gabrielle Essence Eau De Parfum laid beautifully on a table"
-      />
+      <picture>
+        <source
+          srcset="images/image-product-desktop.jpg"
+          media="(min-width: 768px)"
+        />
+        <img
+          class="product-image"
+          src="images/image-product-mobile.jpg"
+          alt="an elegant bottle of Gabrielle Essence Eau De Parfum laid beautifully on a table"
+        />
+      </picture>
       <section class="catalog">
-        <section id="title">
+        <section class="title">
           <p class="tag">PERFUME</p>
           <h1>Gabrielle Essence Eau De Parfum</h1>
           <p>
@@ -57,7 +64,7 @@
       Challenge by
       <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
         >Frontend Mentor</a
-      >. Coded by <a href="#">Your Name Here</a>.
+      >. Coded by <a href="https://github.com/Exc1D">Exceed</a>.
     </footer>
   </body>
 </html>
